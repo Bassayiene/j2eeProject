@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1"
+         xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+                             http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+
+    <display-name>GestionEtudiant</display-name>
+    
+	<!-- servlet etudiant -->
+    <servlet>
+        <servlet-name>MonControleur</servlet-name>
+        <servlet-class>ensa.etudiant.presentation.EtudiantServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>MonControleur</servlet-name>
+        <url-pattern>/aliasAction</url-pattern>
+    </servlet-mapping>
+
+
+	<!-- servlet liste des etudiants -->
+    <servlet>
+        <servlet-name>MonControleurListe</servlet-name>
+        <servlet-class>ensa.etudiant.presentation.ListeEtudiantServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>MonControleurListe</servlet-name>
+        <url-pattern>/etudiants</url-pattern>
+    </servlet-mapping>
+    <welcome-file-list>
+        <welcome-file>views/index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>
